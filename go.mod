@@ -4,15 +4,15 @@ go 1.26.0
 
 require (
 	github.com/pb33f/go-yaml v0.2.0
-	github.com/pb33f/libopenapi v0.45.3
+	github.com/pb33f/libopenapi v0.45.5
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.15.0
+	github.com/urfave/cli/v3 v3.15.2
 )
 
 require (
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
-	github.com/buger/jsonparser v1.6.1 // indirect
+	github.com/buger/jsonparser v1.7.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/pb33f/jsonpath v0.8.5 // indirect
 	github.com/pb33f/ordered-map/v2 v2.3.2 // indirect
